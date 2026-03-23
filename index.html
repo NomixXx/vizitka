@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Личная визитка</title>
+  <meta name="description" content="Личная визитка | HTML • CSS • JavaScript • React • Vue">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <img 
+      id="profile-avatar"
+      src="https://i.pinimg.com/736x/1a/97/81/1a9781f6b2d618126848a9510a978340.jpg" 
+      alt="Фото" 
+      class="avatar"
+    >
+    <h1 id="profile-name">Воловодов Никита</h1>
+    <div id="profile-subtitle" class="subtitle">Frontend-разработчик</div>
+    
+    <div class="socials">
+      <a id="social-tg" href="https://t.me/NomixXx" class="social-btn" title="Telegram">
+        <img src="icons/telegram.svg" alt="Telegram" class="social-icon">
+      </a>
+      <a id="social-gh" href="https://github.com/NomixXx" class="social-btn" title="GitHub">
+        <img src="icons/github.svg" alt="GitHub" class="social-icon">
+      </a>
+      <a id="social-li" href="https://linkedin.com/in/NomixXx" class="social-btn" title="LinkedIn">
+        <img src="icons/in.svg" alt="LinkedIn" class="social-icon">
+      </a>
+      <a id="social-ig" href="https://instagram.com/__nomix__" class="social-btn" title="Instagram">
+        <img src="icons/inst.svg" alt="Instagram" class="social-icon">
+      </a>
+    </div>
+
+    <button id="edit-profile-btn" class="edit-btn">Редактировать профиль</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <section id="about">
+    <h2>Обо мне</h2>
+    <p id="profile-about" class="about-text">
+      Разрабатываю современные и быстрые сайты и приложения.<br>
+      Пишу чистый, понятный и поддерживаемый код.<br><br>
+      Люблю анимации, хорошую типографику и внимание к деталям.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><div class="skill-icon">⚡</div><div class="skill-name">JavaScript (ES6+)</div></div>
+      <div class="skill-card"><div class="skill-icon">🌈</div><div class="skill-name">CSS / SCSS</div></div>
+      <div class="skill-card"><div class="skill-icon">⚛️</div><div class="skill-name">HTML / HTML 5</div></div>
+      <div class="skill-card"><div class="skill-icon">🎨</div><div class="skill-name">Figma</div></div>
+      <div class="skill-card"><div class="skill-icon">🛠</div><div class="skill-name">Git • GitHub</div></div>
+    </div>
+  </section>
+
+  <section id="contacts" class="contacts">
+    <h2>Связаться со мной</h2>
+    <div>
+      <a id="contact-email" href="mailto:volov-nike@mail.com" class="contact-link">📧 volov-nike@mail.com</a>
+      <a id="contact-telegram" href="https://t.me/NomixXx" class="contact-link">✈️ @NomixXx</a>
+      <a id="contact-phone" href="tel:+79933281563" class="contact-link">📱 +7 (993) 328-15-63</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2025 Frontend-разработчик<br>
+  Сделано с ❤️ и большим количеством кофе
+</footer>
+
+<!-- Editor modal -->
+<div id="editor-modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <h3>Редактировать профиль</h3>
+    <form id="profile-form">
+      <label>Имя<br><input type="text" id="input-name" name="name"></label>
+      <label>Профессия / подпись<br><input type="text" id="input-subtitle" name="subtitle"></label>
+      <label>Фото (URL)<br><input type="url" id="input-avatar" name="avatar"></label>
+      <label>Обо мне<br><textarea id="input-about" name="about" rows="4"></textarea></label>
+      <label>Email<br><input type="email" id="input-email" name="email"></label>
+      <label>Telegram (ссылка или @handle)<br><input type="text" id="input-telegram" name="telegram"></label>
+      <label>Телефон<br><input type="tel" id="input-phone" name="phone"></label>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+        <button type="button" id="btn-cancel" class="btn">Отмена</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
